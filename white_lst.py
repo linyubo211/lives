@@ -1,57 +1,46 @@
-#  2026-12-28 00:59:37
+#  2026-12-29 04:50:11
 
 white_lst = [
     'gxlive.snrtv.com',   # reserved
+    'tencentplay.gztv.com',   # reserved
     'nlive.zjkgdcs.com:8572',   # reserved
     'nlive.zjkgdcs.com:8091',   # reserved
-    'live.wjyanghu.com',   # SPEED=19.27X
-    'txmov2.a.kwimgs.com',   # SPEED=17.03X
-    'live.zzyxxw.com:2443',   # SPEED=15.07X
-    'jwplay.hebyun.com.cn',   # SPEED=12.88X
-    'jwplay.hebyun.com.cn:443',   # SPEED=11.70X
-    'jwcdnqx.hebyun.com.cn',   # SPEED=9.53X
-    'ali-xwl.cztv.com',   # SPEED=9.38X
-    'live.xysrmt.cn',   # SPEED=9.20X
-    'srs.iyb983.cn',   # SPEED=8.41X
-    'ali-vl.cztv.com',   # SPEED=8.34X
-    'live.zzyxxw.com:85',   # SPEED=8.28X
-    'stream8.jlntv.cn',   # SPEED=8.12X
-    'live.jinchuanrmt.com:90',   # SPEED=7.76X
-    'hlsal-ldvt.qing.mgtv.com',   # SPEED=7.02X
-    'srs.iyb983.cn:443',   # SPEED=6.70X
-    'jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]',   # SPEED=6.54X
-    'play-sh13.quklive.com',   # SPEED=5.99X
+    '0472.org',   # SPEED=19.47X
+    'srs.iyb983.cn',   # SPEED=15.70X
+    'live.wjyanghu.com',   # SPEED=15.20X
+    'live.zzyxxw.com:2443',   # SPEED=11.45X
+    'srs.iyb983.cn:443',   # SPEED=10.66X
+    'live.jinchuanrmt.com:90',   # SPEED=9.75X
+    'live.xysrmt.cn',   # SPEED=8.71X
+    'hlsal-ldvt.qing.mgtv.com',   # SPEED=7.50X
+    'play-sh13.quklive.com',   # SPEED=7.13X
+    'jrlive.jrntv.com/live/_definst_/shenghuos/playlist.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]',   # SPEED=6.64X
+    'live.gdtv.ah.cn',   # SPEED=6.57X
     'live1.gatv.com.cn:85',   # SPEED=5.88X
-    'live.gdtv.ah.cn',   # SPEED=5.66X
-    'live-auth.51kandianshi.com',   # SPEED=5.35X
-    'tvfile.jyrmt.cn',   # SPEED=5.34X
-    'stream11.jlntv.cn',   # SPEED=5.13X
-    'l.cztvcloud.com',   # SPEED=4.97X
-    'ali-m-l.cztv.com',   # SPEED=4.93X
-    'ali-m-l.cztv.com:80',   # SPEED=4.54X
-    'live.zohi.tv',   # SPEED=4.50X
-    '175.155.106.72:89',   # SPEED=4.13X
-    '8.134.101.151',   # SPEED=3.71X
-    'stream5.jlntv.cn',   # SPEED=3.48X
-    '8.138.7.223',   # SPEED=3.38X
-    'tencentplay.gztv.com',   # SPEED=3.35X
-    'play1-qk.nmtv.cn',   # SPEED=3.34X
-    'play.jinnantv.top',   # SPEED=3.27X
-    'live.metshop.top',   # SPEED=2.96X
-    'tencentplaybusiness.gztv.com',   # SPEED=2.85X
-    '128.14.206.166',   # SPEED=2.81X
-    'nklive.nbs.cn',   # SPEED=2.81X
-    '182.150.115.21:8030',   # SPEED=2.69X
-    'dxtx.hntv.tv',   # SPEED=2.56X
-    'm3u8channel-bx.yunxya.com',   # SPEED=2.52X
-    'www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]',   # SPEED=2.52X
-    '120.76.248.139',   # SPEED=2.45X
-    'm3u8channel-yj.yunxya.com',   # SPEED=2.17X
-    'hls.nntv.cn',   # SPEED=2.14X
-    'www.guzhenm.com:7001',   # SPEED=2.10X
-    'hwapi.yntv.net',   # SPEED=1.95X
-    '615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn',   # SPEED=1.91X
-    'hzcm-live.media.hugd.com',   # SPEED=1.82X
-    'zbbf2.ahbztv.com',   # SPEED=1.77X
-    'livepull-tcyzb.sztv.com.cn',   # SPEED=1.55X
+    '218.84.12.186:8001',   # SPEED=5.80X
+    'ali-m-l.cztv.com',   # SPEED=5.65X
+    'live-auth.51kandianshi.com',   # SPEED=5.50X
+    'tvfile.jyrmt.cn',   # SPEED=5.36X
+    'ali-xwl.cztv.com',   # SPEED=5.27X
+    'live.zohi.tv',   # SPEED=4.96X
+    'live.zzyxxw.com:85',   # SPEED=4.95X
+    '8.134.101.151',   # SPEED=4.52X
+    'qcfile.qcrmt.com',   # SPEED=4.50X
+    '175.155.106.72:89',   # SPEED=4.05X
+    '120.76.248.139',   # SPEED=3.86X
+    '182.150.115.21:8030',   # SPEED=3.62X
+    'play.jinnantv.top',   # SPEED=3.31X
+    '128.14.206.166',   # SPEED=2.95X
+    '218.13.139.26:9901',   # SPEED=2.45X
+    'hwapi.yntv.net',   # SPEED=2.32X
+    'm3u8channel-bx.yunxya.com',   # SPEED=2.27X
+    '8.138.7.223',   # SPEED=2.24X
+    'www.guzhenm.com:7001',   # SPEED=2.19X
+    'hzcm-live.media.hugd.com',   # SPEED=2.05X
+    'www.guzhenm.com:7001/hls/hd-live.m3u8?%E5%85%B3%E6%B3%A8%E5%BE%AE%E4%BF%A1%E5%85%AC%E4%BC%97%E5%8F%B7[%E6%99%B4%E5%9B%AD]',   # SPEED=2.01X
+    'live.metshop.top',   # SPEED=2.00X
+    'hls.nntv.cn',   # SPEED=1.97X
+    '615bbf179ba53515dccad7b1da5d1ad9.livehwc3.cn',   # SPEED=1.94X
+    'zbbf2.ahbztv.com',   # SPEED=1.60X
+    'zjtv-wshls.homecdn.com',   # SPEED=1.57X
 ]
